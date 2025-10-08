@@ -29,6 +29,10 @@ func NewCache(addr, password string, db int) (*Cache, error) {
 	return &Cache{redisClient: client}, nil
 }
 
+func NewCacheWithClient(redisClient *redis.Client) *Cache {
+	return &Cache{redisClient: redisClient}
+}
+
 func GenerateKey(prefix string, data map[string]interface{}) string {
 	// Extract keys and sort them
 	keys := make([]string, 0, len(data))
