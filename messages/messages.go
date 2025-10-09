@@ -42,7 +42,6 @@ type SendingMessageBody struct {
 	CounterpartyID uint   `json:"counterparty_id"`
 	Provider       string `json:"provider"`
 	ProviderChatID string `json:"provider_chat_id"`
-	ProviderMsgID  string `json:"provider_msg_id"`
 	Message        string `json:"message"`
 }
 
