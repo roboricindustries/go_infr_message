@@ -40,6 +40,7 @@ type SendingMessageBody struct {
 	CompanyID      uint   `json:"company_id"`
 	InstanceID     uint   `json:"instance_id"`
 	CounterpartyID uint   `json:"counterparty_id"`
+	OutboundID     string `json:"outbound_id"`
 	Provider       string `json:"provider"`
 	ProviderChatID string `json:"provider_chat_id"`
 	Message        string `json:"message"`
