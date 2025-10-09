@@ -24,18 +24,26 @@ type UnstricMessage struct {
 }
 
 type IncomingMessageBody struct {
-	ClientID   uint   `json:"client_id"`
-	CompanyID  uint   `json:"company_id"`
-	InstanceID uint   `json:"instance_id"`
-	Message    string `json:"message"`
-	Link       string `json:"link"`
+	ClientID       uint   `json:"client_id"`
+	CompanyID      uint   `json:"company_id"`
+	InstanceID     uint   `json:"instance_id"`
+	CounterpartyID uint   `json:"counterparty_id"`
+	Provider       string `json:"provider"`
+	ProviderChatID string `json:"provider_chat_id"`
+	ProviderMsgID  string `json:"provider_msg_id"`
+	Message        string `json:"message"`
+	Link           string `json:"link"`
 }
 
 type SendingMessageBody struct {
-	ClientID   uint   `json:"client_id"`
-	CompanyID  uint   `json:"company_id"`
-	InstanceID uint   `json:"instance_id"`
-	Message    string `json:"message"`
+	ClientID       uint   `json:"client_id"`
+	CompanyID      uint   `json:"company_id"`
+	InstanceID     uint   `json:"instance_id"`
+	CounterpartyID uint   `json:"counterparty_id"`
+	Provider       string `json:"provider"`
+	ProviderChatID string `json:"provider_chat_id"`
+	ProviderMsgID  string `json:"provider_msg_id"`
+	Message        string `json:"message"`
 }
 
 type IncomingMessage struct {
